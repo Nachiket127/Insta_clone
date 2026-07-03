@@ -1,4 +1,4 @@
-# Insta Clone — Job-ready Project README
+# Insta Clone 
 
 Brief: Insta Clone is a lightweight Instagram-like full-stack application built for learning and portfolio use. It demonstrates authentication, file uploads, user relationships (follow), post creation, likes, and a feed ("wall") implemented with a Node/Express API and a React + Vite frontend.
 
